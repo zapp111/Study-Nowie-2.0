@@ -11,6 +11,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "seed:sql": "tsx scripts/generate-seed.ts",
+    "syllabus:md": "tsx scripts/generate-syllabus.ts",
     "setup:sql": "tsx scripts/generate-seed.ts && node scripts/bundle-setup.mjs"
   },
   "dependencies": {
